@@ -7,8 +7,6 @@
 <br>
 💻 Gosto de aprender novas tecnologias e desenvolver projetos para colocar meus conhecimentos em prática.
 <br>
-🚀 Atualmente, estou desenvolvendo meus conhecimentos em JavaScript, Python, SQL, HTML, CSS, Node.js, React e Git/GitHub.
-<br>
 📚 Sempre buscando aprender, desenvolver projetos e evoluir como desenvolvedor.
 
 <p align="left">
