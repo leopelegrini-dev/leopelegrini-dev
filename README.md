@@ -3,7 +3,7 @@
 **`Desenvolvedor FullStack`**
 
 
-🎓 Atualmente curso Ciência da Computação na Faculdade Impacta e sou apaixonado por tecnologia e desenvolvimento de software.
+🎓 Atualmente curso Ciência da Computação na Faculdade Impacta e sou apaixonado por dados e desenvolvimento de software.
 <br>
 💻 Gosto de aprender novas tecnologias e desenvolver projetos para colocar meus conhecimentos em prática.
 <br>
